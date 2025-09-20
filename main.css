@@ -1,0 +1,36 @@
+.button-row{
+    display: flex;  /*Xếp ảnh ngang hàng*/
+    align-items: center; /*Căn giữa các ảnh theo chiều dọc*/
+    margin-top: 10px;  /*Tạo khoảng trống phía trên*/
+}
+.button-row a:nth-of-type(1){
+    margin-right: 30px;
+}
+.button-row a:nth-of-type(2){
+    margin: 5px;
+}
+
+
+.button-row img{
+   width: 50px;  /*Thu nhỏ ảnh còn 50px chiều ngang*/
+   cursor: pointer; /*	Đổi con trỏ chuột thành bàn tay khi rê chuột vào ảnh (dễ nhận biết click)*/
+}
+.img{
+    display: flex;
+    width: 100px;
+    height: 66px;
+    margin-top: 10px;
+    gap: 5px; /*khoang cach giua 2 anh*/
+    object-fit: cover; 
+}
+.anh{
+    width: 700px;
+    margin-bottom: 20px; /* chừa khoảng trắng dưới */
+
+}
+.caption {
+    color: gray;
+    opacity: 0.6; /*độ mờ */
+    font-size: 16px;
+    margin-top: 5px;
+}
